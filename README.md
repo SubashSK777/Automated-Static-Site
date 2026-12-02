@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=260&section=header&text=AutomatedStaticSite&fontSize=58&animation=fadeIn&fontColor=58a6ff&fontAlignY=38&desc=Zero-Touch%20CI%2FCD%20Static%20Site%20Pipeline%20with%20GitHub%20Actions%20%26%20Pages&descAlignY=56&descAlign=50&descColor=8b949e" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=260&section=header&text=Automated-Static-Site&fontSize=58&animation=fadeIn&fontColor=58a6ff&fontAlignY=38&desc=Zero-Touch%20CI%2FCD%20Static%20Site%20Pipeline%20with%20GitHub%20Actions%20%26%20Pages&descAlignY=56&descAlign=50&descColor=8b949e" width="100%" />
 
-[![Deploy Static Site](https://github.com/SubashSK777/AutomatedStaticSite/actions/workflows/deploy.yml/badge.svg)](https://github.com/SubashSK777/AutomatedStaticSite/actions/workflows/deploy.yml)
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Site-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://subashsk777.github.io/AutomatedStaticSite/)
+[![Deploy Static Site](https://github.com/SubashSK777/Automated-Static-Site/actions/workflows/deploy.yml/badge.svg)](https://github.com/SubashSK777/Automated-Static-Site/actions/workflows/deploy.yml)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Site-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://subashsk777.github.io/Automated-Static-Site/)
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
 [![HTML5](https://img.shields.io/badge/HTML5-Static%20Web-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![OIDC](https://img.shields.io/badge/Security-OIDC%20Least%20Privilege-2EA44F?style=for-the-badge&logo=shield&logoColor=white)](https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/about-security-hardening-with-openid-connect)
@@ -14,13 +14,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Push+to+main+%E2%86%92+Verify+%E2%86%92+Package+%E2%86%92+Live+on+GitHub+Pages;Automated+CI+gate+validates+index.html+before+deployment;Secretless+OIDC+token+authentication+with+least+privilege;Zero+manual+FTP%2C+SSH+keys%2C+or+server+maintenance;Live+deployment+status+via+github-pages+environment" alt="Typing SVG" />
 </p>
 
-**[🌐 View Live Deployment](https://subashsk777.github.io/AutomatedStaticSite/) · [⚙️ Inspect Workflow](.github/workflows/deploy.yml) · [📄 View Source](index.html)**
+**[🌐 View Live Deployment](https://subashsk777.github.io/Automated-Static-Site/) · [⚙️ Inspect Workflow](.github/workflows/deploy.yml) · [📄 View Source](index.html)**
 
 </div>
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Star-Struck.png" alt="Star-Struck" width="28" height="28" /> Why AutomatedStaticSite?
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Star-Struck.png" alt="Star-Struck" width="28" height="28" /> Why Automated-Static-Site?
 
 Manual static site deployments—uploading files over FTP, managing long-lived deploy keys, or pushing generated branches—are error-prone and hard to audit. One missing file or broken commit can take down a live site without warning.
 
@@ -29,7 +29,7 @@ Relying on manual deployment steps introduces avoidable risks:
 - ❌ **Credential Sprawl** — Storing static SSH keys or personal access tokens when native OIDC workflows exist.
 - ❌ **No Audit Trail** — Lack of repeatable workflow logs tying every live deployment back to a specific Git commit SHA.
 
-**AutomatedStaticSite** solves this with a clean, declarative **GitHub Actions CI/CD pipeline**: every push to `main` validates `index.html`, packages the site artifact, and deploys securely to **GitHub Pages** using scoped OIDC permissions.
+**Automated-Static-Site** solves this with a clean, declarative **GitHub Actions CI/CD pipeline**: every push to `main` validates `index.html`, packages the site artifact, and deploys securely to **GitHub Pages** using scoped OIDC permissions.
 
 <br/>
 
@@ -84,7 +84,7 @@ Developer pushes commit to `main`
 <table width="100%">
 <tr>
 <th width="50%" align="center">❌ Manual / Legacy `gh-pages` Branch</th>
-<th width="50%" align="center">✅ AutomatedStaticSite Pipeline</th>
+<th width="50%" align="center">✅ Automated-Static-Site Pipeline</th>
 </tr>
 <tr>
 <td>
@@ -111,7 +111,7 @@ Developer pushes commit to `main`
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/File%20Folder.png" width="28"/> Project Structure
 
 ```
-AutomatedStaticSite/
+Automated-Static-Site/
 │
 ├── .github/
 │   └── workflows/
@@ -135,8 +135,8 @@ AutomatedStaticSite/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/SubashSK777/AutomatedStaticSite.git
-cd AutomatedStaticSite
+git clone https://github.com/SubashSK777/Automated-Static-Site.git
+cd Automated-Static-Site
 
 # 2. Serve locally on port 8080
 python -m http.server 8080
@@ -154,7 +154,7 @@ git commit -m "Update site content"
 git push origin main
 ```
 GitHub Actions immediately runs `Deploy Static Site` and publishes updates to:
-**`https://subashsk777.github.io/AutomatedStaticSite/`**
+**`https://subashsk777.github.io/Automated-Static-Site/`**
 
 <br/>
 
