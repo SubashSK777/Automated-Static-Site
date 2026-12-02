@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=260&section=header&text=Automated-Static-Site&fontSize=58&animation=fadeIn&fontColor=58a6ff&fontAlignY=38&desc=Zero-Touch%20CI%2FCD%20Static%20Site%20Pipeline%20with%20GitHub%20Actions%20%26%20Pages&descAlignY=56&descAlign=50&descColor=8b949e" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=260&section=header&text=Automated-Static-Site&fontSize=58&animation=fadeIn&fontColor=58a6ff&fontAlignY=38&desc=Zero-Touch%20CI%2FCD%20Static%20Site%20Pipeline%20with%20GitHub%20Actions%20and%20Pages&descAlignY=56&descAlign=50&descColor=8b949e" width="100%" />
 
 [![Deploy Static Site](https://github.com/SubashSK777/Automated-Static-Site/actions/workflows/deploy.yml/badge.svg)](https://github.com/SubashSK777/Automated-Static-Site/actions/workflows/deploy.yml)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Site-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://subashsk777.github.io/Automated-Static-Site/)
